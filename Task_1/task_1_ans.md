@@ -30,3 +30,10 @@ The lighting system is designed to switch on the lights only when at least one p
 ### Why AND
 
 I used AND because both of the conditions need to be met (must be true/1) in order for the light to be turned on. If only one of the conditions are met the light stays off (0). If OR would be used, only one condition would be needed for the lights to be turned on (S = 1). The lights could turn on when no one is in the room wasting electricity, or the lights could be turned on when there is external sources e.g. sunlight, again wasting resources. This is why I believe AND is the correct choice here.
+
+## Q2: Draw a logic diagram to represent the lighting system.
+### Answer 2
+
+![Logic Diagram](logic_diagram.png)
+
+The Diagram shows  2 inputs P(Person Present) and D(Dark) they both go in the  AND gate and one output comes out S (Lights on) is only 1 when  P and D  are 1  which matches the expression  S = P*D
