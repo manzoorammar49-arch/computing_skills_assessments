@@ -37,3 +37,26 @@ I used AND because both of the conditions need to be met (must be true/1) in ord
 ![Logic Diagram](logic_diagram.png)
 
 The Diagram shows  2 inputs P(Person Present) and D(Dark) they both go in the  AND gate and one output comes out S (Lights on) is only 1 when  P and D  are 1  which matches the expression  S = P*D
+
+
+## Q3: Complete the truth table for the light system based on your Boolean expression.
+
+### Answer 3
+
+**Table 1: Truth table for the smart lighting system**
+
+| P | D | S |
+|---|---|---|
+| 0 | 0 | 0 |
+| 0 | 1 | 0 |
+| 1 | 0 | 0 |
+| 1 | 1 | 1 |
+
+The truth table shows that the light (S) is only on (1) when both P **AND** D are 1. Only 1 out of the 4 combinations turns the light (S) on (1).
+### Verification using Python
+
+The truth table was verified using [Task_1_Q3_table.py](Task_1_Q3_table.py).
+
+![Python truth table output](python_truth_table.png)
+
+The output matches Table 1, which confirms that the truth table is correct.
