@@ -60,3 +60,32 @@ The truth table was verified using [Task_1_Q3_table.py](Task_1_Q3_table.py).
 ![Python truth table output](python_truth_table.png)
 
 The output matches Table 1, which confirms that the truth table is correct.
+
+
+---
+
+## Q4: Explain what happens when the classroom is empty, but the room is dark. Justify your answer using the Boolean expression or the truth table.
+
+### Answer 4
+
+When classroom is empty P = 0 and the room is dark D = 1
+
+**Boolean expression:**
+
+```
+S = P * D = 0 * 1 = 0
+```
+
+This matches the second row of Table 1.
+
+It means the light will remain off as both conditions are not true (1). I used an AND gate hence the light will remain off.
+
+### Explanation
+
+This is the correct behaviour as the lights remain off when either P or D is (0). This helps save energy as when no one is using the room there is no need for a light.
+
+---
+
+## Evaluation
+
+The works well because it only turns the lights on when someone is in the room and it is dark, which saves energy. However, it has some problems. If someone sits very still, the sensor might not detect them, and the lights could turn off. There is also no switch to turn the lights on by hand. To counter this, a manual switch could be added so people can control the lights themselves.
